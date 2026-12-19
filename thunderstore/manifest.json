@@ -1,0 +1,7 @@
+{
+  "name": "SleepNotifier",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "See who just got into bed and how many players are waiting to sleep, with a HUD notification and a sleep status icon.",
+  "dependencies": ["denikson-BepInExPack_Valheim-5.4.2360"]
+}

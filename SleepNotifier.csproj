@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <Version>1.0.0</Version>
+    <ValheimManagedDir>$(VALHEIM_DIR)/valheim_Data/Managed</ValheimManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Compile Remove="tests/**/*.cs" />
+    <EmbeddedResource Include="assets/sleep-status.png" LogicalName="SleepNotifier.sleep-status.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx">
+      <HintPath>$(BEPINEX_DIR)/core/BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="assembly_valheim;assembly_utils;netstandard;UnityEngine;UnityEngine.CoreModule;UnityEngine.ImageConversionModule">
+      <HintPath>$(ValheimManagedDir)/%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
